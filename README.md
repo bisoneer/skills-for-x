@@ -18,7 +18,7 @@ More skills coming.
 ## Quick start
 
 ```bash
-git clone https://github.com/jbrck/skills-for-x.git
+git clone https://github.com/bisoneer/skills-for-x.git
 cd skills-for-x/seed-post
 cp .env.example .env
 python3 scripts/seed-post.py "bitcoin"

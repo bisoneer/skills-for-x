@@ -26,7 +26,7 @@ Give it a phrase. It searches the full archive through the official X API, pins 
 ## Setup
 
 ```bash
-git clone https://github.com/jbrck/skills-for-x.git
+git clone https://github.com/bisoneer/skills-for-x.git
 cd skills-for-x/seed-post
 cp .env.example .env
 ```

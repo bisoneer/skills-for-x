@@ -1,7 +1,7 @@
 ---
 name: seed-post
 description: "Find the first mention of any phrase on X using the official API."
-author: https://github.com/jbrck
+author: https://github.com/bisoneer
 license: MIT
 platforms: [linux, macos]
 prerequisites:
